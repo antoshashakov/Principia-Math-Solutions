@@ -11,8 +11,8 @@ Nothing here is inferred.
 - **Source manuscript, sha256-pinned:**
 
 ```
-1d120ea6306ab6841667a1e94d693480dbaa725a46562cc06150737c51bcb703  paper/erdos123_lean_journal.tex
-36188fae0dde7f753fafb458c7b6108d882875daf8cb658a0185779aa78a1775  paper/erdos123_lean_journal.pdf
+63cf4bf6e27915cd6e20e0fed85c18cb10a0300c3b5549887c358264febacaa3  paper/erdos123_lean_journal.tex
+5f671a4577a3d7795eee3bdac23853ec9165043e095706a8e04cc806b0a96212  paper/erdos123_lean_journal.pdf
 ```
 
 All claims about "the paper" refer to exactly those bytes.
